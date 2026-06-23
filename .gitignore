@@ -1,0 +1,7 @@
+strmlit
+venv
+__pycache__
+*/__pycache__
+.codegpt
+.env
+.streamlit
